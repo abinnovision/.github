@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abinnovision/.github/main/profile/assets/banner.svg" width="720" alt="$ whoami: abi group GmbH, software company from Germany. We build software for the ones building tomorrow.">
-</p>
+# abi group
 
-One team that builds software for clients, runs its own products and open sources the tools underneath.
+We build software for the ones building tomorrow.
+
+A software company from Germany. We build for clients, run our own products and open source the tools underneath.
 
 [abigroup.io](https://abigroup.io) · [Blog](https://abigroup.io/en/blog) · [LinkedIn](https://www.linkedin.com/company/abi-group-gmbh)
 
