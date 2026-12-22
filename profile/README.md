@@ -1,8 +1,4 @@
-# abi group
-
-We build software for the ones building tomorrow.
-
-A software company from Germany. We build for clients, run our own products and open source the tools underneath.
+We build software for clients, run our own products and open source the tools underneath.
 
 [abigroup.io](https://abigroup.io) · [Blog](https://abigroup.io/en/blog) · [LinkedIn](https://www.linkedin.com/company/abi-group-gmbh)
 
@@ -14,14 +10,7 @@ A software company from Germany. We build for clients, run our own products and 
 
 ### Open source
 
-Every package comes from a system we run ourselves.
-
-- **Browser**: [recaptcha-v3](https://github.com/abinnovision/recaptcha-v3) · [vue-recaptcha-v3](https://github.com/abinnovision/vue-recaptcha-v3)
-- **Backend**: [nestjs-commons](https://github.com/abinnovision/nestjs-commons) · [payloadcms-commons](https://github.com/abinnovision/payloadcms-commons) · [cross-policy](https://github.com/abinnovision/cross-policy) · [seljs](https://github.com/abinnovision/seljs)
-- **Platform**: [tallyrelease](https://github.com/abinnovision/tallyrelease) · [gh-token-broker](https://github.com/abinnovision/gh-token-broker) · [hatchet-controller](https://github.com/abinnovision/hatchet-controller) · [actions](https://github.com/abinnovision/actions)
-- **Tooling**: [js-commons](https://github.com/abinnovision/js-commons) · [oidc-token-cli](https://github.com/abinnovision/oidc-token-cli) · [ssh-pve](https://github.com/abinnovision/ssh-pve)
-
-[All repositories →](https://github.com/orgs/abinnovision/repositories?type=public)
+Every package comes from a system we run ourselves. [All repositories →](https://github.com/orgs/abinnovision/repositories?type=public)
 
 ---
 
